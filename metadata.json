@@ -1,0 +1,6 @@
+{
+  "name": "Hammad — Digital Universe",
+  "description": "A futuristic holographic AI command center portfolio with a talking AI guide, 3D interactive objects, and AI Lab.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
